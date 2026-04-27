@@ -1,0 +1,29 @@
+# Secrets / runtime
+.env
+.env.local
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-journal
+
+# Build output
+/ia-contexto
+/bin/
+*.exe
+*.test
+*.out
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Documents (keep proprietary content out of the repo)
+*.docx
+*.pdf
+*.xlsx
+*.xls
+*.xlsm
+*.csv
